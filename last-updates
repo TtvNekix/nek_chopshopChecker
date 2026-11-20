@@ -1,2 +1,17 @@
-V2.0.0 - Qbox support and framework auto-detect, inventory/keys/dispatch bridges, server-authoritative jobs, reputation and tiers, new work-order NUI, 10 languages. See CHANGELOG.md.
+V2.0.0
+ - Qbox support and automatic framework detection (Qbox, ESX, QBCore).
+ - Inventory bridge: ox_inventory, qb-inventory, ps-inventory, qs-inventory, core_inventory and custom.
+ - Vehicle keys bridge: the job owner gets the keys after the lockpick (qbx_vehiclekeys and more, or custom).
+ - Minimum police on duty and dispatch alerts with auto-detection or custom.
+ - Server-authoritative jobs: validated parts, rewards and selling; anti-teleport delivery check (admins exempt).
+ - Cooldowns survive restarts; admin command chopshop_resetcd <all|id>.
+ - Time limits for pickup and scrapping.
+ - Reputation levels, vehicle tiers, quality-based loot and per-stack selling.
+ - More parts: bonnet, boot, engine and seats.
+ - Invite a partner before you start scrapping.
+ - New work-order NUI: job board, job slip with notes, loose notes, partner invite and smooth animations (ox_lib menus as fallback).
+ - 10 languages through ox_lib locales.
+ - Exports: GetJobStatus (client), GetReputation and AddReputation (server).
+ - Fixes: wheels falling off properly, ped targets after long trips, accurate rejection messages.
+ - Docs in English, Spanish, Portuguese (BR), French and German. See CHANGELOG.md.
 V1.0 Launched.
